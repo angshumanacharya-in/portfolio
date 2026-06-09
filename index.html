@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Angshuman Acharya</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Angshuman's Portfolio<span>.</span></div>
+            
+            <button class="menu-toggle" id="mobile-menu-btn" aria-label="Toggle navigation menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <ul class="nav-links" id="nav-menu">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Works</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="about" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-text">
+                <h3>Hi, I am</h3>
+                <h1>Angshuman Acharya</h1>
+                <h2>CS Engineer & Technical Educator</h2>
+                <p>I build robust software solutions and craft deep, masterclass-level technical education content. Specializing in low-level languages, web technologies, and software architecture.</p>
+                
+                <div class="cta-buttons">
+                    <a href="Angshuman Acharya Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary"><i class="fa-solid fa-file-pdf"></i> View Resume</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/angshuman-acharya-909b52216/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://www.youtube.com/@acharya_in" target="_blank" rel="noopener"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="hero-image-container">
+                <img src="Photo.jpg" alt="Angshuman Acharya Profile Photo" class="profile-photo">
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+        <h2 class="section-title">Core Expertise</h2>
+        <div class="skills-container">
+            <div class="skill-category">
+                <h3><i class="fa-solid fa-code"></i> Languages</h3>
+                <ul>
+                    <li>C / C++</li>
+                    <li>Java</li>
+                    <li>Python</li>
+                    <li>JavaScript</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h3><i class="fa-solid fa-laptop-code"></i> Web & Design</h3>
+                <ul>
+                    <li>HTML5 / CSS3</li>
+                    <li>System Design (LLD/HLD)</li>
+                    <li>Data Structures & Algorithms</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h3><i class="fa-solid fa-chalkboard-user"></i> Content & Media</h3>
+                <ul>
+                    <li>Technical Education / Udemy Instructing</li>
+                    <li>LaTeX Document & E-book Engineering</li>
+                    <li>VBA Automation & Presentation Architecture</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <h2 class="section-title">Featured Works</h2>
+        <div class="projects-grid">
+            
+            <div class="project-card clickable-card" data-link="https://www.udemy.com/user/angshuman-acharya/">
+                <div class="project-content">
+                    <h3>Comprehensive C Programming Masterclass</h3>
+                    <p>A deep-dive, production-grade course designed for absolute clarity and foundational engineering mastery. Published on Udemy.</p>
+                    <div class="project-tags">
+                        <span>C</span><span>Education</span><span>Course Design</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card clickable-card" data-link="https://github.com/yourusername">
+                <div class="project-content">
+                    <h3>LaTeX Automation Engines</h3>
+                    <p>A suite of custom VBA automation tools and LaTeX structures designed to compile professional, highly technical e-books and multi-page technical reports seamlessly.</p>
+                    <div class="project-tags">
+                        <span>LaTeX</span><span>VBA</span><span>Automation</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card clickable-card" data-link="https://github.com/yourusername">
+                <div class="project-content">
+                    <h3>Advanced DSA & System Design Blueprints</h3>
+                    <p>A comprehensive repository mapping complex low-level designs (LLD), high-level systems architecture, and fundamental algorithmic solutions.</p>
+                    <div class="project-tags">
+                        <span>C++</span><span>Java</span><span>LLD</span><span>DSA</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <h2 class="section-title">Let's Collaborate</h2>
+        <p class="contact-subtitle">Have an interesting project, educational venture, or speaking engagement? Drop a message.</p>
+        
+        <form class="contact-form" action="https://script.google.com/macros/s/AKfycbxsaZuSIMwp0WeQEFJvbrLabOCYMQ1TVN8wzmkRBxuh2jk6OWWL7dNYDZl5buy88X3R/exec" method="POST" id="portfolio-form">
+            <div class="form-group">
+                <input type="text" name="name" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+                <input type="email" name="email" placeholder="Your Email" required>
+            </div>
+            <div class="form-group">
+                <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary submit-btn">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Angshuman Acharya. Built for performance and clarity.</p>
+    </footer>
+
+    <div id="success-popup" class="popup-overlay">
+        <div class="popup-card">
+            <div class="popup-icon">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <h2>Message Sent!</h2>
+            <p>Thank you, <span id="visitor-name" style="color: var(--accent-color); font-weight: 600;">visitor</span>! Your message has been recorded directly in the Google Sheet. I will get back to you shortly.</p>
+            <button id="close-popup-btn" class="btn btn-primary">Close</button>
+        </div>
+    </div>
+
+    </body>
+</html>
